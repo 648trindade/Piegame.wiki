@@ -8,16 +8,16 @@ _Piegame object for color representations_
 
 | value            | description |
 | :--------------- | :---------- |
-| Piegame::Color.r |	Gets or sets the red value of the Color. |
-| Piegame::Color.g |	Gets or sets the green value of the Color. |
-| Piegame::Color.b |	Gets or sets the blue value of the Color. |
-| Piegame::Color.a |	Gets or sets the alpha value of the Color. |
-| Piegame::Color.cmy |	Gets or sets the CMY representation of the Color. |
-| Piegame::Color.hsva |	Gets or sets the HSVA representation of the Color. |
-| Piegame::Color.hsla |	Gets or sets the HSLA representation of the Color. |
-| Piegame::Color.i1i2i3 |	Gets or sets the I1I2I3 representation of the Color. |
-| Piegame::Color.normalize |	Returns the normalized RGBA values of the Color. |
-| Piegame::Color.correct_gamma |	Applies a certain gamma value to the Color. |
+| [Piegame::Color.r](#r) |	Gets or sets the red value of the Color. |
+| [Piegame::Color.g](#g) |	Gets or sets the green value of the Color. |
+| [Piegame::Color.b](#b) |	Gets or sets the blue value of the Color. |
+| [Piegame::Color.a](#a) |	Gets or sets the alpha value of the Color. |
+| [Piegame::Color.cmy](#cmy) |	Gets or sets the CMY representation of the Color. |
+| [Piegame::Color.hsva](#hsva) |	Gets or sets the HSVA representation of the Color. |
+| [Piegame::Color.hsla](#hsla) |	Gets or sets the HSLA representation of the Color. |
+| [Piegame::Color.i1i2i3](#i1i2i3)        |	Gets or sets the I1I2I3 representation of the Color. |
+| [Piegame::Color.normalize](#normalize)     |	Returns the normalized RGBA values of the Color. |
+| [Piegame::Color.correct_gamma](#correct_gamma) |	Applies a certain gamma value to the Color. |
 
 The Color class represents RGBA color values using a value range of 0-255. It allows basic arithmetic operations — binary operations +, -, *, //, %, and unary operation ~`` — to create new colors, supports conversions to other color spaces such as ``HSV or HSL and lets you adjust single color channels. Alpha defaults to 255 when not given. The arithmetic operations and correct_gamma() method preserve subclasses. For the binary operators, the class of the returned color is that of the left hand color object of the operator.
 
