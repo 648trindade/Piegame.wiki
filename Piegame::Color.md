@@ -83,7 +83,7 @@ The HSLA representation of the Color. The HSLA components are in the ranges H = 
 ### i1i2i3()
 _Gets or sets the I1I2I3 representation of the Color._
 
-   i1i2i3 -> new double[3]
+    i1i2i3 -> new double[3]
 
 The I1I2I3 representation of the Color. The I1I2I3 components are in the ranges I1 = [0, 1], I2 = [-0.5, 0.5], I3 = [-0.5, 0.5]. Note that this will not return the absolutely exact I1I2I3 values for the set RGB values in all cases. Due to the RGB mapping from 0-255 and the I1I2I3 mapping from 0-1 rounding errors may cause the I1I2I3 values to differ slightly from what you might expect.
 
