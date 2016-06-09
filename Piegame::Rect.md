@@ -29,7 +29,7 @@ _Piegame object for storing rectangular coordinates_
 | [Piegame::Rect.collidedict](#collidedict)	|	test if one rectangle in a dictionary intersects|
 | [Piegame::Rect.collidedictall](#collidedictall)	|	test if all rectangles in a dictionary intersect|
 
-Piegame uses Rect objects to store and manipulate rectangular areas. A Rect can be created from a combination of left, top, width, and height values. Rects can also be created from python objects that are already a Rect or have an attribute named “rect”.
+Piegame uses Rect objects to store and manipulate rectangular areas. A Rect can be created from a combination of left, top, width, and height values.
 
 Any Piegame function that requires a Rect argument also accepts any of these values to construct a Rect. This makes it easier to create Rects on the fly as arguments to functions.
 
@@ -44,13 +44,6 @@ The Rect object has several virtual attributes which can be used to move and ali
     center, centerx, centery
     size, width, height
     w,h
-
-All of these attributes can be assigned to:
-
-rect1.right = 10
-rect2.center = (20,30)
-
-Assigning to size, width or height changes the dimensions of the rectangle; all other assignments move the rectangle without resizing it. Notice that some attributes are integers and others are pairs of integers.
 
 If a Rect has a nonzero width or height, it will return True for a nonzero test. Some methods return a Rect with 0 size to represent an invalid rectangle.
 
